@@ -163,6 +163,37 @@ The game should be funny. Ideas to pick from, with each stop getting at least on
 - **Deer.** A staring contest you can't win.
 - **"Last gas for 200 km"** signs that get more dramatic every time.
 
+## 5b. Promotion: free tickets (proposal)
+
+The idea: players who finish the game can win a free ticket to the Saskatoon show.
+
+**Why not "the first 10 to finish":**
+- It's easy to cheat. The game runs in the browser, so anyone technical can fake a finish in seconds.
+- It rewards whoever hears about the game first, so it stops working after day one, and the game is meant to build
+  hype over several weeks.
+- Many winners may not be anywhere near Saskatoon.
+
+**Proposal:**
+1. **Finish the game → enter a draw.** The ending screen shows an entry form: name, email, city, a box to confirm they
+   can get to Saskatoon on March 13, and a box (unticked by default) to join the mailing list.
+2. **Draw 5 pairs of tickets** (or whatever the venue allows), about a week before the show. Pairs, because nobody
+   road-trips alone, and the winner brings a friend who might buy merch.
+3. **The secret "by 11" ending** gives a bonus entry or a special prize: watch soundcheck, a signed setlist, or a
+   shout-out from the stage.
+4. **Everyone who finishes** gets a small discount code for tickets, if the venue or ticketing platform supports it.
+   That rewards every player, not just the winners.
+
+**To check before announcing** (not legal advice, just the usual Canadian contest checklist):
+- A short **rules page**: dates, number and value of prizes, how winners are picked, eligibility, and that no purchase
+  is needed.
+- Canadian contests based on chance usually ask winners a **skill-testing question**, a simple math question asked
+  before the prize is given.
+- Many contests **exclude Quebec** because it has extra contest rules.
+- **Email consent:** joining the mailing list has to be a separate, unticked opt-in (Canada's anti-spam law).
+- **With the venue:** how many comp tickets or guest-list spots we get, and whether a discount code is possible.
+- **Tech impact:** the entry form needs a small backend or a form service, and we'd be collecting personal data, so
+  we need a short privacy note.
+
 ## 6. Tech (short version)
 
 - Runs in the browser, **mobile first** (most people will tap it from Instagram). No install.
@@ -170,7 +201,7 @@ The game should be funny. Ideas to pick from, with each stop getting at least on
   or Cloudflare Pages). It's free or nearly free.
 - **The music stays private until release.** Audio files never go in this repo. At launch, we either add them once the
   songs are out, or load them from private storage.
-- No accounts and no personal data collected. A leaderboard, if we want one, comes later.
+- No accounts. The only personal data is the optional ticket-draw entry (section 5b). A leaderboard, if we want one, comes later.
 
 ## 7. Things to be careful with
 
@@ -212,7 +243,8 @@ The game should be funny. Ideas to pick from, with each stop getting at least on
 5. **Other songs** to use, for example "Always Dance in the Kitchen" for the Hanna scene, or "Swing Sway" for Rosetown?
 6. **The manager:** a real person? Would they voice their own angry phone calls?
 7. **Launch timing:** release the game with the new single, or as a countdown to the show?
-8. **What should the game drive people to:** tickets, the new single, Instagram follows, a mailing list?
+8. **Ticket draw:** how many comp tickets can we get from Capitol Music Club? Is a discount code possible?
+9. **What should the game drive people to:** tickets, the new single, Instagram follows, a mailing list?
 
 ## 9. Rough timeline (show: March 13, 2027)
 
