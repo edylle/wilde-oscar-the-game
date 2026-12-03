@@ -61,18 +61,19 @@ Before opening or updating a pull request that **changes code**: `npm run check`
 issues** in the files you changed. If a rule gives a false positive, disable it on that line with a comment saying
 why, and mention it in the PR. Docs-only PRs are exempt.
 
-It isn't set up yet, because there's no code. **Set it up in the first code PR,** the same way as
+It isn't set up yet, because there's no code. **Set up the rest in the first code PR,** the same way as
 `the-carnage-racing-game` (a sibling repo on this machine; copy from it):
 
 - **SonarQube rules inside ESLint:** `eslint-plugin-sonarjs` (SonarSource's own JS/TS rules, the same ones *SonarQube
   for IDE* uses) with its `recommended` config, next to `typescript-eslint` strict. Sonar issues then fail `npm run
   lint`, `npm run check`, and CI. No SonarQube server, no token.
 - **`npm run check`** = lint + typecheck + unit tests + build + e2e smoke.
-- **Claude Code hooks** in `.claude/settings.json` (needs Eddy's approval, since it changes Claude's config):
+- **Claude Code hooks** (already in place, in `.claude/settings.json` and `.claude/hooks/`; they do nothing until
+  `package.json` exists):
   - `post-edit-lint.sh` (PostToolUse on Edit/Write) lints each edited `.ts`/`.js` file and reports SonarJS/ESLint
     problems right away.
   - `pre-pr-check.sh` (PreToolUse on Bash) runs `npm run check` before every `gh pr create` and blocks the PR if it
-    fails. It skips the check when the branch only edits existing `docs/*.md` files.
+    fails. It skips the check when the branch only changes Markdown files.
   - Never bypass or edit either hook to get a PR through.
 - **Pre-commit hook** (simple-git-hooks + lint-staged) running ESLint and Prettier on staged files.
 - **GitHub Actions CI** running `npm run check` on pull requests and on `main`.
