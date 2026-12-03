@@ -36,7 +36,7 @@ The lyrics are basically a level map, and the geography is real:
 | The gig, the 6-hour drive, leaving at 5 AM with snacks and music | Calgary | **Ch. 1: Load the van** |
 | Heading east, sunrise on the highway | Hwy 9 east of Calgary | Driving segment |
 | Past the pen, down into the valley, coffee in "the Drum" | Drumheller (Drumheller Institution, the badlands, the dinosaur) | **Ch. 2: Drumheller** |
-| Park in the alley, a *quick* hello to Chad's mom (Chad is an old friend of the lead singer, who wrote the song) | Hanna | **Ch. 3: Hanna** |
+| Park in the alley, a *quick* hello to Chad's mom (Chad is an old friend of Neil, who wrote the song) | Hanna | **Ch. 3: Hanna** |
 | Running late, and the time zone eats another hour | AB/SK border (in winter Saskatchewan is 1 hour ahead of Alberta) | **Ch. 4: The border** |
 | A girl in Rosetown, and a long afternoon | Rosetown, SK | **Ch. 5: Rosetown** |
 | The manager is furious, the drums go in, the show is on | Saskatoon | **Ch. 6: Showtime** |
@@ -73,16 +73,17 @@ Placeholder ideas only. **The band should fill in real personalities, in-jokes, 
 
 | Character | Perk (gameplay) | Their scene / twist |
 |---|---|---|
-| **Eddy** (lead guitar) | Solo boost lasts longer | Takes the Rosetown detour from a guitarist's angle? A busking minigame to pay for gas? |
-| **Marc** (drums) | Packs the van faster (drums are the hardest gear to fit) | Rhythm minigame for loading/unloading the kit; "drums and volume" at the show |
-| **Lead singer** (wrote the song) | Talks the band out of trouble (speed trap, angry manager) | Hanna is *their* chapter: Chad is their old friend, so the visit to his mom is longer and more personal |
-| **(Other members?)** | ? | ? |
+| **Neil Cooke** (lead vocals, rhythm guitar; wrote the song) | Talks the band out of trouble (speed trap, angry manager) | Hanna is Neil's chapter: Chad is Neil's old friend, so the visit to his mom is longer and more personal |
+| **Mike Lowes** (guitar, backing vocals) | Harmony bonus: sing-alongs keep morale up longer | ? (brainstorm) |
+| **Eddy Landy** (lead guitar) | Solo boost lasts longer | Takes the Rosetown detour from a guitarist's angle? A busking minigame to pay for gas? |
+| **Marc Kelley** (drums) | Packs the van faster (drums are the hardest gear to fit) | Rhythm minigame for loading/unloading the kit; "drums and volume" at the show |
+| **Barry Taitinger** (bass, backing vocals) | Holds the low end: the van stays steadier in prairie wind and on ice | ? (brainstorm) |
 | **The Manager** (unlockable?) | Plays the trip in reverse: phone calls, schedules, damage control | Hidden mode after you finish once |
 
 Other ways the choice could change things:
 
 - **Who drives** changes the driving segments (careful driver vs. lead foot).
-- **Different dialogue** in Hanna: the lead singer knows her well; the others are meeting her for the first time.
+- **Different dialogue** in Hanna: Neil knows her well; the others are meeting her for the first time.
 - **The Rosetown chapter** changes the most, depending on whose story it is (see "Things to be careful with").
 
 ## 4. How it plays
@@ -113,7 +114,7 @@ saves time but lowers **band morale**, and low morale makes everything slower. T
 4. **Hanna.** Park in a tight alley (a parking minigame), then "say hi *fast*": a dialogue scene where you try to
    leave and Chad's mom keeps finding kind reasons for you to stay. The joke is on the band, who are in a rush and
    trying not to be rude, never on her. Leaving too fast costs morale (and the care package).
-   **Chad's mom has passed away**, so this scene should feel warm, like a memory, and the lead singer decides how
+   **Chad's mom has passed away**, so this scene should feel warm, like a memory, and Neil decides how
    she's shown (see section 8).
 5. **The border.** A short cutscene where the clock visibly jumps forward an hour. Everyone groans.
 6. **Rosetown.** The big choice: stop or keep driving. Stopping is the "song" path (and costs the afternoon);
@@ -180,8 +181,8 @@ The game should be funny. Ideas to pick from, with each stop getting at least on
 - **Beer and driving.** The song has beer in the van. In the game, the beer stays in the cooler for *after* the show,
   and the driver never drinks. Same with speeding: it's a risk that gets punished, not a strategy.
 - **Real people.** Chad's mom has passed away. She can stay in the game as a warm, kind character, but only the way
-  the lead singer wants her shown, and the jokes are never at her expense. It's worth checking with Chad too, if the
-  lead singer is still in touch. The manager should OK their character. The Rosetown girl should be clearly fictional
+  Neil wants her shown, and the jokes are never at her expense. It's worth checking with Chad too, if Neil is still
+  in touch. The manager should OK their character. The Rosetown girl should be clearly fictional
   and handled sweetly: it's a crush and a lost afternoon, nothing more.
 - **Real places.** Drumheller's dinosaur and the town names are fine to reference. The penitentiary appears as scenery
   only, not as a joke.
@@ -194,13 +195,16 @@ The game should be funny. Ideas to pick from, with each stop getting at least on
   world; the end screen links to the real show.
 - Stems for both songs: yes, we can get them.
 - Coffee shop: a parody that reminds people of Tim Hortons (see section 7).
-- Chad is an old friend of the lead singer, not a band member. His mom has passed away.
+- The band: **Neil Cooke** (lead vocals, rhythm guitar), **Mike Lowes** (guitar, backing vocals), **Eddy Landy**
+  (lead guitar), **Marc Kelley** (drums), **Barry Taitinger** (bass, backing vocals).
+- Chad is an old friend of Neil, not a band member. His mom has passed away.
 
 **Still open**
 
-1. **Who's in the band right now?** Names, instruments, and one or two real habits or in-jokes each (Marc on drums,
-   Eddy on lead guitar, the lead singer, and who else?).
-2. **For the lead singer:** how should Chad's mom appear? Options: (a) a warm on-screen character, (b) only hinted at
+1. **Band brainstorm: personalities and jokes.** For each member: one or two real habits or in-jokes, who drives (and
+   how), what they order at the coffee shop, and what they'd fight about in the van. This decides the perks, the
+   dialogue, and most of the jokes bank. The perks in section 3 are placeholders until then.
+2. **For Neil:** how should Chad's mom appear? Options: (a) a warm on-screen character, (b) only hinted at
    (a lit porch, a care package waiting, her voice through the screen door), or (c) a short dedication in the credits.
    Should Chad appear, and is he OK with it?
 3. **Is this a real trip?** Any true stories from it (or from other tours) that should be in the game? More jokes?
