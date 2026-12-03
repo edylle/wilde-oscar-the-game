@@ -57,20 +57,27 @@ people. Leave placeholders and ask.
 
 ### Code quality: SonarQube before every PR
 
-Before opening or updating a pull request that **changes code**, run a SonarQube analysis and fix new issues (bugs,
-vulnerabilities, security hotspots, code smells). Mention the result in the PR description. Docs-only PRs are exempt.
+Before opening or updating a pull request that **changes code**: `npm run check` passes, and there are **no SonarQube
+issues** in the files you changed. If a rule gives a false positive, disable it on that line with a comment saying
+why, and mention it in the PR. Docs-only PRs are exempt.
 
-Sonar isn't set up yet, because there's no code. **Set it up as part of the first code PR:**
+It isn't set up yet, because there's no code. **Set it up in the first code PR,** the same way as
+`the-carnage-racing-game` (a sibling repo on this machine; copy from it):
 
-- **Local analysis (what Claude runs before a PR):** SonarQube Community Build in Docker plus the scanner:
-  - `docker run -d --name sonarqube -p 9000:9000 sonarqube:community`
-  - Use the npm scanner `npx @sonar/scan` (no global install), with a `sonar-project.properties` file at the repo root.
-  - The token stays in an environment variable (`SONAR_TOKEN`), never in the repo.
-- **In the editor (optional):** the *SonarQube for IDE* extension (formerly SonarLint) for live feedback in VS Code.
-- **On GitHub (optional, later):** SonarQube Cloud is free for public repos and can comment on every PR. It's worth
-  adding once there's real code. If the repo goes private, it stops being free, so local analysis stays the baseline.
-
-Before relying on these commands, check Sonar's current docs: tool names and image tags change.
+- **SonarQube rules inside ESLint:** `eslint-plugin-sonarjs` (SonarSource's own JS/TS rules, the same ones *SonarQube
+  for IDE* uses) with its `recommended` config, next to `typescript-eslint` strict. Sonar issues then fail `npm run
+  lint`, `npm run check`, and CI. No SonarQube server, no token.
+- **`npm run check`** = lint + typecheck + unit tests + build + e2e smoke.
+- **Claude Code hooks** in `.claude/settings.json` (needs Eddy's approval, since it changes Claude's config):
+  - `post-edit-lint.sh` (PostToolUse on Edit/Write) lints each edited `.ts`/`.js` file and reports SonarJS/ESLint
+    problems right away.
+  - `pre-pr-check.sh` (PreToolUse on Bash) runs `npm run check` before every `gh pr create` and blocks the PR if it
+    fails. It skips the check when the branch only edits existing `docs/*.md` files.
+  - Never bypass or edit either hook to get a PR through.
+- **Pre-commit hook** (simple-git-hooks + lint-staged) running ESLint and Prettier on staged files.
+- **GitHub Actions CI** running `npm run check` on pull requests and on `main`.
+- **Editor (optional):** the *SonarQube for IDE* extension (formerly SonarLint) for live feedback in VS Code. Its
+  diagnostics are extra: an empty list doesn't prove a file was checked. The ESLint run is the real check.
 
 ### Versions: always the latest LTS
 
