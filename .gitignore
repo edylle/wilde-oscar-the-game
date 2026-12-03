@@ -1,0 +1,20 @@
+# Unreleased music and lyrics must never land in this public repo.
+*.mp3
+*.wav
+*.flac
+*.aiff
+*.aif
+*.m4a
+*.ogg
+*.docx
+*.doc
+*.pages
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Node (for later)
+node_modules/
+dist/
