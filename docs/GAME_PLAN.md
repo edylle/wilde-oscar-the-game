@@ -1,4 +1,4 @@
-# Saskatoon by 11: game plan (draft v0.1)
+# Saskatoon by 11: game plan (draft v0.2)
 
 A working document for the band. Nothing here is decided. Add ideas, cross things out, argue in the PR comments.
 
@@ -12,9 +12,15 @@ A working document for the band. Nothing here is decided. Add ideas, cross thing
 **It's 5 AM in Calgary. The show in Saskatoon is tonight. The band swears they'll be there by 11.**
 
 A short, funny road-trip game you play in the browser, on your phone or laptop, in about 10 to 20 minutes. You pick a band
-member, load the van, and drive east across the prairie: coffee in Drumheller, a dinosaur, a quick hello to Chad's mom
-in Hanna, a time zone that steals an hour, a distraction in Rosetown, and a manager blowing up your phone the whole
-way. It ends on stage in Saskatoon, with a link to come see the real show.
+member, load the van, and drive east across the prairie: coffee in Drumheller, a dinosaur, a "quick" hello to an
+old friend's mom in Hanna, a time zone that steals an hour, a distraction in Rosetown, and a manager blowing up your phone the whole
+way. It ends on stage in Saskatoon, with a link to come see the real show:
+**Capitol Music Club, Saskatoon, March 13, 2027.**
+
+**Tone: fun and funny first.** Every stop should have at least one joke (see the jokes bank in section 5).
+
+The song's trip is its own story (the gig in the lyrics is at "the Roxy"), so the game happens in the song's world and
+only the end screen points to the real show.
 
 The song **"Saskatoon by 11"** is the plot. Each verse is a chapter. **"Dude Let's Go"** is the energy: the title
 screen, the departure, and the "crank the radio" boost.
@@ -30,7 +36,7 @@ The lyrics are basically a level map, and the geography is real:
 | The gig, the 6-hour drive, leaving at 5 AM with snacks and music | Calgary | **Ch. 1: Load the van** |
 | Heading east, sunrise on the highway | Hwy 9 east of Calgary | Driving segment |
 | Past the pen, down into the valley, coffee in "the Drum" | Drumheller (Drumheller Institution, the badlands, the dinosaur) | **Ch. 2: Drumheller** |
-| Park in the alley, a *quick* hello to Chad's mom | Hanna | **Ch. 3: Hanna** |
+| Park in the alley, a *quick* hello to Chad's mom (Chad is an old friend of the lead singer, who wrote the song) | Hanna | **Ch. 3: Hanna** |
 | Running late, and the time zone eats another hour | AB/SK border (in winter Saskatchewan is 1 hour ahead of Alberta) | **Ch. 4: The border** |
 | A girl in Rosetown, and a long afternoon | Rosetown, SK | **Ch. 5: Rosetown** |
 | The manager is furious, the drums go in, the show is on | Saskatoon | **Ch. 6: Showtime** |
@@ -69,14 +75,14 @@ Placeholder ideas only. **The band should fill in real personalities, in-jokes, 
 |---|---|---|
 | **Eddy** (lead guitar) | Solo boost lasts longer | Takes the Rosetown detour from a guitarist's angle? A busking minigame to pay for gas? |
 | **Marc** (drums) | Packs the van faster (drums are the hardest gear to fit) | Rhythm minigame for loading/unloading the kit; "drums and volume" at the show |
-| **Chad** | Skips the Hanna stop's time penalty, or makes it *worse*, because it's his mom | Hanna is *his* chapter: a longer, funnier, more personal scene |
+| **Lead singer** (wrote the song) | Talks the band out of trouble (speed trap, angry manager) | Hanna is *their* chapter: Chad is their old friend, so the visit to his mom is longer and more personal |
 | **(Other members?)** | ? | ? |
 | **The Manager** (unlockable?) | Plays the trip in reverse: phone calls, schedules, damage control | Hidden mode after you finish once |
 
 Other ways the choice could change things:
 
 - **Who drives** changes the driving segments (careful driver vs. lead foot).
-- **Different dialogue** with Chad's mom depending on who's talking to her.
+- **Different dialogue** in Hanna: the lead singer knows her well; the others are meeting her for the first time.
 - **The Rosetown chapter** changes the most, depending on whose story it is (see "Things to be careful with").
 
 ## 4. How it plays
@@ -85,7 +91,7 @@ Other ways the choice could change things:
 
 **Drive → stop → mini-scene → back on the road**, always against **the clock**.
 
-Every choice costs minutes: a bigger coffee order, a dinosaur photo, staying for Chad's mom's story. Skipping things
+Every choice costs minutes: a bigger coffee order, a dinosaur photo, staying for a second slice of pie in Hanna. Skipping things
 saves time but lowers **band morale**, and low morale makes everything slower. The fun is in the trade-offs.
 
 ### Things to track
@@ -102,10 +108,13 @@ saves time but lowers **band morale**, and low morale makes everything slower. T
    to a music store).
 2. **Highway segments.** Simple lane driving: deer, ice, a snowplow, prairie wind, a semi to pass, and **speed
    traps**. Getting pulled over costs a lot of time, so speeding is a gamble, not a free win.
-3. **Drumheller.** The coffee run: remember everyone's order (a memory minigame). Optional dinosaur selfie (costs
+3. **Drumheller.** The coffee run at the parody coffee shop (section 7): remember everyone's order (a memory minigame). Optional dinosaur selfie (costs
    time, boosts morale, and unlocks a share image).
 4. **Hanna.** Park in a tight alley (a parking minigame), then "say hi *fast*": a dialogue scene where you try to
-   leave and Chad's mom keeps finding reasons for you to stay. Leaving too fast costs morale (and maybe sandwiches).
+   leave and Chad's mom keeps finding kind reasons for you to stay. The joke is on the band, who are in a rush and
+   trying not to be rude, never on her. Leaving too fast costs morale (and the care package).
+   **Chad's mom has passed away**, so this scene should feel warm, like a memory, and the lead singer decides how
+   she's shown (see section 8).
 5. **The border.** A short cutscene where the clock visibly jumps forward an hour. Everyone groans.
 6. **Rosetown.** The big choice: stop or keep driving. Stopping is the "song" path (and costs the afternoon);
    skipping it is the only way to the secret 11 AM ending.
@@ -125,12 +134,33 @@ saves time but lowers **band morale**, and low morale makes everything slower. T
   simple 2D style (pixel art or flat cartoon) keeps it cheap and readable on phones. Caricatures of band members need
   reference photos and everyone's OK.
 - **Prairie scenery:** sunrise, flat fields, grain elevators, the badlands dropping into the Drumheller valley, snow.
-  It's a February trip, so it should look like winter.
-- **Music:** if we can get **stems** (separate drums, bass, guitars, vocals), the music can react to gameplay: just drums
-  while you're stopped, full band when you crank the radio, and the solo during the boost. That would be the
-  standout feature.
+  The trip happens before the March show, so it should look like winter.
+- **Music (stems confirmed):** with separate drums, bass, guitars, and vocals, the music reacts to gameplay: just
+  drums while you're stopped, full band when you crank the radio, and the solo during the boost. This is the
+  standout feature. Stems stay out of the repo like the rest of the audio.
 - **Voice:** band members recording short lines ("Dude, let's go!", groans at the time zone) would add a lot of charm for
   very little effort.
+
+### Jokes bank (add more!)
+
+The game should be funny. Ideas to pick from, with each stop getting at least one:
+
+- **The time zone.** The border sign says "Welcome to Saskatchewan. Set your clock ahead one hour. Your manager already
+  did." A local explains, very proudly, that Saskatchewan *never* changes its clocks.
+- **It's flat.** "Out here you can watch your dog run away for three days." The GPS says: "Continue straight for 412
+  km." There's an "I spy" minigame where the only answers are "grain elevator" and "sky".
+- **The manager's texts** escalate from "where r u", to "WHERE R U", to a voice memo that's just screaming, to a single
+  🙂, which is by far the scariest.
+- **Packing the van.** The drummer insists every cymbal is essential. The van has a name, and a personality.
+- **The coffee order.** Someone always changes their order at the window, and somebody always forgets their wallet.
+- **The dinosaur** in Drumheller gives surprisingly good life advice. Selfie in its mouth?
+- **Hanna** is famously the hometown of a *very* successful rock band. A sign says "Hometown of a huge rock band"
+  and, underneath, "(not this one)". No names, just a wink.
+- **The beer cooler** has a padlock and a sticky note in the manager's handwriting: "AFTER THE SHOW."
+- **The radio.** There's one station on the prairie and it keeps playing Wilde Oscar. "Dude, that's us!"
+- **The speed trap.** The officer turns out to be a fan and wants a selfie, which costs you time anyway.
+- **Deer.** A staring contest you can't win.
+- **"Last gas for 200 km"** signs that get more dramatic every time.
 
 ## 6. Tech (short version)
 
@@ -143,38 +173,49 @@ saves time but lowers **band morale**, and low morale makes everything slower. T
 
 ## 7. Things to be careful with
 
-- **Tim Hortons is a real brand.** "Timmy's" as a word in a song is fine, but in the game we shouldn't use their
-  logo, cups, or look. A parody coffee shop with an obvious wink is safer.
+- **The coffee shop is a parody.** It should remind people of Tim Hortons without using their name, logo, cup design,
+  or slogans. Their phrases like "Double-Double" and "Roll Up the Rim" are trademarks, so we make up our own.
+  Suggestion: **"Tim Rex's"**, a dinosaur-themed donut shop in Drumheller, with a "Scratch the Claw to Win" cup
+  contest and "Dino Bits". Other names are welcome.
 - **Beer and driving.** The song has beer in the van. In the game, the beer stays in the cooler for *after* the show,
   and the driver never drinks. Same with speeding: it's a risk that gets punished, not a strategy.
-- **Real people.** Chad's mom: is she OK being in a game? Same for the manager. The Rosetown girl should be clearly
-  fictional, and handled sweetly. It's a crush and a lost afternoon, nothing more.
+- **Real people.** Chad's mom has passed away. She can stay in the game as a warm, kind character, but only the way
+  the lead singer wants her shown, and the jokes are never at her expense. It's worth checking with Chad too, if the
+  lead singer is still in touch. The manager should OK their character. The Rosetown girl should be clearly fictional
+  and handled sweetly: it's a crush and a lost afternoon, nothing more.
 - **Real places.** Drumheller's dinosaur and the town names are fine to reference. The penitentiary appears as scenery
   only, not as a joke.
 
 ## 8. Questions for the band
 
-1. **Show details:** the plan so far says February, but the website lists **Saskatoon on Mar 13, 2027 at the Capitol Music
-   Club**, and the song says "the Roxy". Which date and venue goes on the end screen? (The site's other "upcoming" dates
-   also say 2027. Worth checking.)
-2. **Who's in the band right now?** Names, instruments, and one or two real habits or in-jokes each. Who is Chad?
-3. **Is this a real trip?** Any true stories from it (or from other tours) that should be in the game?
-4. **"Dude Let's Go":** is this the 2022 EP song re-recorded, or a new one with the same name?
-5. **Stems:** can we get separate tracks for both songs from the mix/master sessions?
-6. **Other songs** to use: maybe "Always Dance in the Kitchen" for a scene at Chad's mom's, or "Swing Sway" for the
-   Rosetown chapter?
-7. **The manager:** a real person? Would they voice their own angry phone calls?
-8. **Launch timing:** release the game with the single, or a few weeks before the show as a countdown?
-9. **What should the game drive people to:** tickets, the new single, Instagram follows, a mailing list?
+**Already answered**
 
-## 9. Rough timeline (to fit a February/March show)
+- Show: **Capitol Music Club, Saskatoon, March 13, 2027** (the website is right). The song's "Roxy" stays in the game
+  world; the end screen links to the real show.
+- Stems for both songs: yes, we can get them.
+- Coffee shop: a parody that reminds people of Tim Hortons (see section 7).
+- Chad is an old friend of the lead singer, not a band member. His mom has passed away.
+
+**Still open**
+
+1. **Who's in the band right now?** Names, instruments, and one or two real habits or in-jokes each (Marc on drums,
+   Eddy on lead guitar, the lead singer, and who else?).
+2. **For the lead singer:** how should Chad's mom appear? Options: (a) a warm on-screen character, (b) only hinted at
+   (a lit porch, a care package waiting, her voice through the screen door), or (c) a short dedication in the credits.
+   Should Chad appear, and is he OK with it?
+3. **Is this a real trip?** Any true stories from it (or from other tours) that should be in the game? More jokes?
+4. **"Dude Let's Go":** is this the 2022 EP song re-recorded, or a new one with the same name?
+5. **Other songs** to use, for example "Always Dance in the Kitchen" for the Hanna scene, or "Swing Sway" for Rosetown?
+6. **The manager:** a real person? Would they voice their own angry phone calls?
+7. **Launch timing:** release the game with the new single, or as a countdown to the show?
+8. **What should the game drive people to:** tickets, the new single, Instagram follows, a mailing list?
+
+## 9. Rough timeline (show: March 13, 2027)
 
 | When | What |
 |---|---|
-| Dec 2026 | Finish this plan with the band; answer the questions above; pick an art style |
+| Dec 2026 | Finish this plan with the band; answer the open questions; pick an art style; get the stems |
 | Early Jan 2027 | Playable prototype: driving + clock + one stop (Drumheller) |
-| Mid Jan | All chapters roughly playable; first art and music pass |
-| Late Jan | Band playtest, polish, results card, ticket links |
-| ~3–4 weeks before the show | Launch, ideally alongside the new single |
-
-If the show is really March 13, everything shifts about a month later. That's welcome breathing room.
+| Late Jan | All chapters roughly playable; first art and music pass |
+| Early Feb | Band playtest, jokes pass, results card, ticket links |
+| Mid Feb (~4 weeks before the show) | Launch, ideally alongside the new single |
